@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6Nz7vMYhKO0=",
+  "success": true,
+  "projectFilePath": "D:\\i-fikra\\kafka-Prometheus-project-main\\KafkaDotNetConsumer\\KafkaDotNetConsumer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Youssef\\.nuget\\packages\\confluent.kafka\\2.14.0\\confluent.kafka.2.14.0.nupkg.sha512",
+    "C:\\Users\\Youssef\\.nuget\\packages\\librdkafka.redist\\2.14.0\\librdkafka.redist.2.14.0.nupkg.sha512"
+  ],
+  "logs": []
+}

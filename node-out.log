@@ -1,0 +1,22 @@
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+📊 Live metrics WebSocket ready — emitting system:health every 1s
+
+🚀 Server listening on http://localhost:3004
+📡 WebSocket live on ws://localhost:3004
+✅ Kafka Producer Connected
+
+======================================================
+📡 [STAGE 1] GET /api/order
+🆔 Trace ID generated:  40c5c478a9158bae8088a674578
+======================================================
+
+──────────────────────────────────────────────────────
+🛒 Order request | Trace: 40c5c478a9158bae8088a674578
+⏳ Simulating 3s processing delay…
+──────────────────────────────────────────────────────
+📨 Event produced to 'order-events' | Trace: 40c5c478a9158bae8088a674578
+✨ [STAGE 4] Finished in 3307.69ms
+🔌 Live metrics client connected  [id=CwtmWdM2Ehp8voreAAAB]
+🔌 Live metrics client connected  [id=mFo7dfxxTlbg_Ez8AAAD]
+🔌 Client disconnected [id=mFo7dfxxTlbg_Ez8AAAD] reason=transport close
+🔌 Client disconnected [id=CwtmWdM2Ehp8voreAAAB] reason=transport close
